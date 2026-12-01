@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ammar Hossam | Cybersecurity &amp; Full-Stack</title>
+<meta name="description" content="Ammar Hossam, cybersecurity student at SUTECH. Full-stack and IoT builder. SciLab, SmartAttend, The Last Floor, and a network security track in progress.">
+<meta name="theme-color" content="#05070c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ammar Hossam | Cybersecurity &amp; Full-Stack">
+<meta property="og:description" content="Cybersecurity student at SUTECH. I build systems that have to work under load: a bilingual virtual biology lab, live lecture attendance, a 30-floor horror game.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script>document.documentElement.className += " js";</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#missions">Skip to missions</a>
+
+<div class="boot" id="boot" aria-hidden="true">
+  <div class="boot-inner">
+    <p class="boot-line" data-line="0">&gt; mounting operator profile ...</p>
+    <p class="boot-line" data-line="1">&gt; verifying clearance: VISITOR</p>
+    <p class="boot-line" data-line="2">&gt; loading mission files: 4 active, 2 field ops</p>
+    <p class="boot-line" data-line="3">&gt; comms channel open</p>
+    <button class="boot-skip" id="bootSkip" type="button">Enter site</button>
+  </div>
+</div>
+
+<div class="grid-bg" aria-hidden="true"></div>
+<div class="scan" aria-hidden="true"></div>
+
+<header class="topbar">
+  <a class="brand" href="#top"><span class="dot" aria-hidden="true"></span>AMMAR<span class="slash">//</span>OPS</a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#missions">Missions</a>
+    <a href="#console">Console</a>
+    <a href="#record">Record</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="status">
+    <span class="pulse" aria-hidden="true"></span>
+    <span class="status-text">ONLINE</span>
+    <span class="clock" id="clock">CAIRO --:--</span>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="bracket">[</span> OPERATIONS PROFILE <span class="bracket">]</span> CAIRO, EGYPT</p>
+      <h1 class="glitch" id="hero-title" data-text="AMMAR HOSSAM">AMMAR HOSSAM</h1>
+      <p class="role">Cybersecurity student. Full-stack and IoT builder. Linux and network security.</p>
+      <p class="brief">
+        I build practical tools: a bilingual virtual biology lab for science
+        students, a live lecture attendance system, a 30-floor horror game in Egyptian Arabic, and a
+        steel company's bilingual site. Right now I'm working through the Palo Alto Networks Academy
+        network security track.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#missions">Open mission files</a>
+        <a class="btn btn-ghost" href="#console">Talk to the console</a>
+      </div>
+      <ul class="meta">
+        <li><span class="k">BASE</span> Cairo, EG</li>
+        <li><span class="k">UNIT</span> SUTECH</li>
+        <li><span class="k">ROLE</span> VP, Ofoq &amp; Nova clubs</li>
+      </ul>
+    </div>
+
+    <aside class="hud" aria-label="Active objectives">
+      <div class="radar" aria-hidden="true">
+        <div class="radar-ring r1"></div>
+        <div class="radar-ring r2"></div>
+        <div class="radar-ring r3"></div>
+        <div class="radar-sweep"></div>
+        <span class="blip b1"></span>
+        <span class="blip b2"></span>
+        <span class="blip b3"></span>
+        <span class="blip b4"></span>
+        <span class="radar-core"></span>
+      </div>
+      <h2 class="hud-title">ACTIVE OBJECTIVES</h2>
+      <ul class="objectives">
+        <li>
+          <span class="obj-name">SciLab</span>
+          <span class="obj-tag live">LIVE</span>
+        </li>
+        <li>
+          <span class="obj-name">SmartAttend</span>
+          <span class="obj-tag build">BUILT</span>
+        </li>
+        <li>
+          <span class="obj-name">The Last Floor</span>
+          <span class="obj-tag build">BUILD</span>
+        </li>
+        <li>
+          <span class="obj-name">Network security track</span>
+          <span class="obj-tag prog">IN PROGRESS</span>
+        </li>
+      </ul>
+      <p class="hud-foot">STATUS BOARD · SOURCE: PROFILE + REPOS</p>
+    </aside>
+  </section>
+
+  <section class="console-wrap reveal" id="console" aria-labelledby="console-title">
+    <div class="section-head">
+      <h2 id="console-title"><span class="num">01</span> Comms terminal</h2>
+      <p class="section-sub">A simulated portfolio command interface. It runs scripted commands about me, not a real shell. Type <code>help</code>.</p>
+    </div>
+
+    <div class="terminal" id="terminal">
+      <div class="term-bar">
+        <span class="term-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="term-title">portfolio-console (simulated)</span>
+        <span class="term-badge">CH-01</span>
+      </div>
+      <div class="term-body" id="termBody" role="log" aria-live="polite" aria-label="Terminal output">
+        <div class="log" id="log">
+          <p class="line cmd">COMMAND&gt; Operator on deck. Identify yourself.</p>
+          <p class="line say">AMMAR&gt; Ammar Hossam. Cybersecurity at SUTECH. I break things, then build them better.</p>
+          <p class="line cmd">COMMAND&gt; On record: a live lab, a client site, an attendance system, a game, two clubs. Confirm.</p>
+          <p class="line say">AMMAR&gt; Confirmed. Plus a virtual microscope lab with over 1,300 licensed slides.</p>
+          <p class="line cmd">COMMAND&gt; Copy. Visitor, type <b>help</b> if you want the file.</p>
+        </div>
+      </div>
+      <form class="term-input-row" id="termForm" autocomplete="off">
+        <label class="prompt" for="termInput">visitor@ops:~$</label>
+        <input id="termInput" name="cmd" type="text" spellcheck="false" autocomplete="off"
+               aria-label="Type a command" placeholder="help">
+      </form>
+      <div class="term-hints" aria-hidden="true">
+        <button type="button" data-cmd="help">help</button>
+        <button type="button" data-cmd="whoami">whoami</button>
+        <button type="button" data-cmd="missions">missions</button>
+        <button type="button" data-cmd="stack">stack</button>
+        <button type="button" data-cmd="contact">contact</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="missions reveal" id="missions" aria-labelledby="missions-title">
+    <div class="section-head">
+      <h2 id="missions-title"><span class="num">02</span> Mission files</h2>
+      <p class="section-sub">Four builds, two field ops. Open a file for the briefing and the stack.</p>
+    </div>
+
+    <div class="cards">
+
+      <article class="card reveal" data-op="scilab" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Open briefing: SciLab">
+        <div class="card-top">
+          <span class="op-id">OP-01</span>
+          <span class="op-tag live">LIVE</span>
+        </div>
+        <h3>SciLab</h3>
+        <p class="card-sub">Free bilingual virtual biology lab for Faculty of Science students.</p>
+        <p class="card-line">A virtual microscope with over 1,300 licensed slides, practical exam practice and labelled diagrams, in Arabic and English.</p>
+        <ul class="chips">
+          <li>React 19</li><li>TypeScript</li><li>Vite</li><li>Tailwind</li><li>Cloudflare Workers</li>
+        </ul>
+        <span class="open-hint">Open briefing <span aria-hidden="true">→</span></span>
+      </article>
+
+      <article class="card reveal" data-op="smartattend" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Open briefing: SmartAttend">
+        <div class="card-top">
+          <span class="op-id">OP-02</span>
+          <span class="op-tag build">BUILT</span>
+        </div>
+        <h3>SmartAttend</h3>
+        <p class="card-sub">Live lecture attendance for universities.</p>
+        <p class="card-line">A doctor starts a session, students check in from a phone browser with a rotating code or QR, and the roster fills live.</p>
+        <ul class="chips">
+          <li>Python</li><li>Flask</li><li>SQLite</li><li>Docker</li><li>Fly.io</li>
+        </ul>
+        <span class="open-hint">Open briefing <span aria-hidden="true">→</span></span>
+      </article>
+
+      <article class="card reveal" data-op="lastfloor" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Open briefing: The Last Floor">
+        <div class="card-top">
+          <span class="op-id">OP-03</span>
+          <span class="op-tag build">IN DEV</span>
+        </div>
+        <h3>The Last Floor <span class="ar">الدور الأخير</span></h3>
+        <p class="card-sub">A 30-floor Egyptian horror game, first person, mobile first.</p>
+        <p class="card-line">3 AM in an old Cairo building. The lift is broken, the delivery is for the roof flat, and every stair gate is locked until you beat the floor.</p>
+        <ul class="chips">
+          <li>three.js</li><li>TypeScript</li><li>Vite</li><li>WebAudio</li>
+        </ul>
+        <span class="open-hint">Open briefing <span aria-hidden="true">→</span></span>
+      </article>
+
+      <article class="card reveal" data-op="tawakol" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Open briefing: Al-Tawakol Steel">
+        <div class="card-top">
+          <span class="op-id">OP-04</span>
+          <span class="op-tag live">CLIENT</span>
+        </div>
+        <h3>Al-Tawakol Steel</h3>
+        <p class="card-sub">Bilingual site for a steel fabrication and galvanizing company.</p>
+        <p class="card-line">Arabic and English for a fabricator in 10th of Ramadan City. Structure, layout and copy built from scratch, served through Cloudflare.</p>
+        <ul class="chips">
+          <li>HTML</li><li>CSS</li><li>Cloudflare</li><li>Arabic RTL</li>
+        </ul>
+        <span class="open-hint">Open briefing <span aria-hidden="true">→</span></span>
+      </article>
+    </div>
+
+    <h3 class="field-head">Field ops</h3>
+    <div class="field-ops">
+      <article class="field reveal">
+        <span class="op-id">FO-01</span>
+        <h4>Ofoq Student Club</h4>
+        <p>Vice president at SUTECH. Ran the annual sponsor outreach and produced the event and print material: the Traverse Summit booth and pitch, posters, logo stickers.</p>
+        <a class="text-link" href="https://linktr.ee/ofoq.su.tech" target="_blank" rel="noopener noreferrer">Ofoq links <span aria-hidden="true">↗</span></a>
+      </article>
+      <article class="field reveal">
+        <span class="op-id">FO-02</span>
+        <h4>Nova Student Club</h4>
+        <p>Vice president at SUTECH. Running the club end to end: planning, people, and the events themselves.</p>
+        <p class="field-note">No public link yet.</p>
+      </article>
+      <article class="field reveal">
+        <span class="op-id">FO-03</span>
+        <h4>Network security track</h4>
+        <p>Working through the Palo Alto Networks Academy course: firewalls, packet captures, and reading traffic instead of guessing at it.</p>
+        <p class="field-note">In progress.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="record reveal" id="record" aria-labelledby="record-title">
+    <div class="section-head">
+      <h2 id="record-title"><span class="num">03</span> Service record</h2>
+      <p class="section-sub">Where the work sits right now.</p>
+    </div>
+    <div class="table-wrap">
+      <table class="record-table">
+        <thead>
+          <tr><th scope="col">Role</th><th scope="col">Unit</th><th scope="col">Status</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Cybersecurity student</td><td>SUTECH</td><td><span class="pill live">Active</span></td></tr>
+          <tr><td>Vice president</td><td>Nova Student Club</td><td><span class="pill live">Active</span></td></tr>
+          <tr><td>Vice president</td><td>Ofoq Student Club</td><td><span class="pill live">Active</span></td></tr>
+          <tr><td>Full-stack and IoT developer</td><td>Client and personal builds</td><td><span class="pill live">Active</span></td></tr>
+          <tr><td>Network security track</td><td>Palo Alto Networks Academy</td><td><span class="pill prog">In progress</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="toolbelt">
+      <div class="belt">
+        <h3>Languages</h3>
+        <ul class="chips"><li>Python</li><li>TypeScript</li><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
+      </div>
+      <div class="belt">
+        <h3>Web, backend, deploy</h3>
+        <ul class="chips"><li>React</li><li>Vite</li><li>Tailwind</li><li>three.js</li><li>Flask</li><li>SQLite</li><li>Docker</li><li>Cloudflare Workers</li><li>Vercel</li><li>Fly.io</li></ul>
+      </div>
+      <div class="belt">
+        <h3>Systems and networking</h3>
+        <ul class="chips"><li>Linux</li><li>ESP32</li><li>Wireshark</li><li>Cisco Packet Tracer</li><li>Palo Alto firewalls</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact reveal" id="contact" aria-labelledby="contact-title">
+    <div class="contact-panel">
+      <p class="eyebrow"><span class="bracket">[</span> OPEN CHANNEL <span class="bracket">]</span></p>
+      <h2 id="contact-title">Send the brief. I'll answer with a build.</h2>
+      <p class="contact-sub">Code, project questions, or a site that needs building. GitHub is the fastest route.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/Ammarhossamalqahran" target="_blank" rel="noopener noreferrer">github.com/Ammarhossamalqahran</a>
+        <a class="btn btn-ghost" href="https://scilab.amarhossam0000.workers.dev/" target="_blank" rel="noopener noreferrer">Try SciLab</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>Hand-built static site. No trackers, no analytics, no fonts fetched from anywhere.</p>
+  <p class="footer-right">AMMAR HOSSAM · CAIRO</p>
+</footer>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle" tabindex="-1">
+    <div class="modal-head">
+      <span class="op-id" id="modalId">OP-00</span>
+      <button class="modal-close" type="button" data-close aria-label="Close briefing">✕</button>
+    </div>
+    <h2 id="modalTitle">Mission</h2>
+    <p class="modal-sub" id="modalSub"></p>
+    <div class="modal-links" id="modalLinks"></div>
+    <p class="radio-note">DRAMATIZED BRIEFING · stylized dialogue, not a transcript</p>
+    <div class="radio" id="modalRadio" aria-label="Mission dialogue"></div>
+    <h3 class="modal-h3">Objectives</h3>
+    <ul class="obj-list" id="modalObj"></ul>
+    <h3 class="modal-h3">Stack</h3>
+    <ul class="chips" id="modalStack"></ul>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
